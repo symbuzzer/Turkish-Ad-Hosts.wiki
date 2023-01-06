@@ -1,0 +1,3 @@
+  - Download and install any ad-blocker extension from Chrome Web Store (https://chrome.google.com/webstore/category/extensions)  
+  - Add this link to host sources: https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/hosts  
+  - And finally ready to use
