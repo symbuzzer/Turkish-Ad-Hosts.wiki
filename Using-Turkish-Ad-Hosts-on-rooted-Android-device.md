@@ -1,0 +1,7 @@
+  - Download and install latest version of AdAway from: https://github.com/AdAway/AdAway/releases  
+  - Enable "Systemless Hosts" from Magisk settings.  
+  - Select "Root based ad blocker" and give root permission to AdAway.
+  - Add this link to "Location" section on "host sources": https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/hosts and enter any "Label"  
+  - Don't change "List format: BLOCK" and "Type: URL"  
+  - If you get a "failed to apply" error, try disconnecting the VPN and restarting the application.  
+  - And finally ready to use  
