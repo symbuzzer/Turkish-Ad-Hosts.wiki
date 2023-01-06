@@ -1,0 +1,3 @@
+  - Chrome Web Mağazasından herhangi bir reklam engelleme eklentisi indirin (https://chrome.google.com/webstore/category/extensions)  
+  - https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/hosts linkini host kaynaklarına ekleyin.  
+  - Ve nihayet kullanıma hazır  
