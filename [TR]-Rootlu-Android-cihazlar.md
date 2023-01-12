@@ -1,4 +1,4 @@
-  - AdAway'ın son sürümünü https://github.com/AdAway/AdAway/releases adresinden indirin ve kurun.  
+  - [AdAway](https://github.com/AdAway/AdAway/releases)'ın son sürümünü indirin ve kurun.  
   - Magisk ayarlarından "Sistemsiz hosts" seçeneğini aktifleştirin.  
   - "Root temelli reklam engelleyici"yi seçin ve root izni verin.    
   - https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/hosts linkini "host kaynakları" bölümündeki "Location" bölümüne herhangi bir "Label" girerek ekleyin.  
