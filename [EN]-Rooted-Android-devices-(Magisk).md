@@ -1,3 +1,3 @@
   - Download latest version of [Magisk Module](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) from your device  
-  - Install "Turkish-Ad-Hosts-Magisk-Module-vyymmddhh.zip" file from Magisk app's modules sections  
+  - Install "Turkish-Ad-Hosts-Magisk-Module-vyymmddhh.zip" file from Magisk app's modules section  
   - Reboot device
