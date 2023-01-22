@@ -18,7 +18,7 @@
 ## Otomatik kurulum ve otomatik güncelleme
 > Uyarılar:  
 > > - Bu işlemler sonucunda eğer daha önce yüklemişseniz eski hosts dosyası kayıtlarınız silinir!
-> > - Bu scripti kullanmanız halinde, Windows'u her başlattığınızda, script güncelleme işlemi için sizi karşılar!    
+> > - Bu scripti kullanmanız halinde, Windows'u her başlattığınızda, eğer hosts dosyası güncellenmişse script güncelleme işlemi için sizi karşılar!    
   
 > Yükleme:  
 > > - [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) sayfasından son sürüm "turkish-ad-hosts-windows.bat" dosyasını indirin ve çift tıklayarak çalıştırın.  
