@@ -11,6 +11,7 @@
 > > - Windows bilgisayarınızdaki "Bilgisayarım > C:\Windows\System32\drivers\etc" klasöründeki "hosts" dosyasını silin.  
 > > - Windows sistemi orijinal hosts dosyasını daha sonra otomatik olarak oluşturacaktır.  
   
+-------------------------------
 # Otomatik kurulum ve otomatik güncelleme
 > Yükleme:  
 > > - [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) sayfasından son sürüm "turkish-ad-hosts-windows.bat" dosyasını indirin ve çift tıklayarak çalıştırın.  
