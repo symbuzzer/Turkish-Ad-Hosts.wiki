@@ -1,12 +1,12 @@
 ### [EN] Using Turkish-Ad-Hosts on different devices/platforms  
  > [Chrome based browsers](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Chrome-based-browsers)  
- > [Windows PC's]()  
+ > [Windows PC's](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Windows-PC's)  
  > [Non rooted Android devices](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Non-rooted-Android-devices)  
  > [Rooted Android devices (Adaway)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Rooted-Android-devices-(Adaway))  
  > [Rooted Android devices (Magisk)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Rooted-Android-devices-(Magisk))  
 ### [TR] Turkish-Ad-Hosts'u farklı cihaz ve platformlarda kullanma  
  > [Chrome tabanlı tarayıcılar](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Chrome-tabanl%C4%B1-taray%C4%B1c%C4%B1lar)  
- > [Windows Bilgisayarlar]()  
+ > [Windows Bilgisayarlar](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Windows-Bilgisayarlar)  
  > [Rootsuz Android cihazlar](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Rootsuz-Android-cihazlar)  
  > [Rootlu Android cihazlar (Adaway)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Rootlu-Android-cihazlar-(Adaway))  
  > [Rootlu Android cihazlar (Magisk)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Rootlu-Android-cihazlar-(Magisk))  
