@@ -4,6 +4,9 @@
 > > - Overwrite the "hosts" file you downloaded to the "hosts" file in the "My Computer > C:\Windows\System32\drivers\etc" folder on your Windows computer.  
 > > - No need to restart Windows.  
   
+> Updating:  
+> > - You should periodically check for updates from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page and download the latest "hosts" file here and repeat the installation process above.
+  
 > Uninstallation:  
 > > - Delete the "hosts" file in the "My Computer > C:\Windows\System32\drivers\etc" folder on your Windows computer.  
 > > - The Windows system will automatically create the original hosts file later.  
@@ -11,8 +14,10 @@
 # Automatic installation and automatic update
 > Installation:  
 > > - Download the latest version "turkish-ad-hosts-windows.bat" from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page and double-click to run.  
-> > - At the first run, the script will download the latest "hosts" file from Github to your computer and copy it to the required location.  
-> > - Then every time you run Windows, the script will automatically perform the necessary updates.  
+> > - At the first run, the script will download the latest "hosts" file from Github to your computer and copy it to the required location. 
+  
+> Updating:   
+> > - Every time you run Windows, the script will automatically perform the necessary updates.  
   
 > Uninstallation:  
 > > - Delete the "turkish-ad-hosts-windows.bat" file in the "My Computer > C:\Users\ %yourusername%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" folder on your Windows computer.  
