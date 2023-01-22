@@ -1,4 +1,4 @@
-# Manuel kurulum ve manuel güncelleme  
+## Manuel kurulum ve manuel güncelleme  
 > Uyarılar:  
 > > - Bu işlemler sonucunda eğer daha önce yüklemişseniz eski hosts dosyası kayıtlarınız silinir!  
   
@@ -15,7 +15,7 @@
 > > - Windows sistemi orijinal hosts dosyasını daha sonra otomatik olarak oluşturacaktır.  
   
 -------------------------------
-# Otomatik kurulum ve otomatik güncelleme
+## Otomatik kurulum ve otomatik güncelleme
 > Uyarılar:  
 > > - Bu işlemler sonucunda eğer daha önce yüklemişseniz eski hosts dosyası kayıtlarınız silinir!
 > > - Bu scripti kullanmanız halinde, Windows'u her başlattığınızda, script güncelleme işlemi için sizi karşılar!    
