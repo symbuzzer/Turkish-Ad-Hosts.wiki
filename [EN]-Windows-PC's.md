@@ -1,4 +1,4 @@
-# Manual installation and manual update  
+## Manual installation and manual update  
 > Warnings:  
 > > - As a result of these operations, your old hosts file records will be deleted if you have installed them before!  
   
@@ -15,7 +15,7 @@
 > > - The Windows system will automatically create the original hosts file later.  
   
 -------------------------------
-# Automatic installation and automatic update
+## Automatic installation and automatic update
 > Warnings:  
 > > - As a result of these operations, your old hosts file records will be deleted if you have installed them before!  
 > > - If you use this script, every time you start Windows, the script welcomes you for the update process!  
