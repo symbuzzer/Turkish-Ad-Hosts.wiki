@@ -1,4 +1,4 @@
-# Manuel kurulum ve manuel güncelleme:  
+# Manuel kurulum ve manuel güncelleme  
 > Yükleme:  
 > > - [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) sayfasından son sürüm "hosts" dosyasını indirin.  
 > > - İndirdiğiniz "hosts" dosyasını Windows bilgisayarınızdaki "Bilgisayarım > C:\Windows\System32\drivers\etc" klasöründeki "hosts" dosyasının üzerine yazın.  
