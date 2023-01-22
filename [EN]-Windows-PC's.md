@@ -28,6 +28,6 @@
 > > - Every time you run Windows, the script will automatically perform the necessary updates.  
   
 > Uninstallation:  
-> > - Delete the "turkish-ad-hosts-windows.bat" file in the "My Computer > C:\Users\ %yourusername%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" folder on your Windows computer.  
+> > - Delete the "startup.bat" file in the "My Computer > C:\Users\ %yourusername%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" folder on your Windows computer.  
 > > - Delete the "hosts" file in the "My Computer > C:\Windows\System32\drivers\etc" folder on your Windows computer.  
 > > - The Windows system will automatically create the original hosts file later.  
