@@ -11,6 +11,7 @@
 > > - Delete the "hosts" file in the "My Computer > C:\Windows\System32\drivers\etc" folder on your Windows computer.  
 > > - The Windows system will automatically create the original hosts file later.  
   
+-------------------------------
 # Automatic installation and automatic update
 > Installation:  
 > > - Download the latest version "turkish-ad-hosts-windows.bat" from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page and double-click to run.  
