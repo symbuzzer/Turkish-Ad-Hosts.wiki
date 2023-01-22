@@ -18,7 +18,7 @@
 ## Automatic installation and automatic update
 > Warnings:  
 > > - As a result of these operations, your old hosts file records will be deleted if you have installed them before!  
-> > - If you use this script, every time you start Windows, the script welcomes you for the update process!  
+> > - If you use this script, every time you start Windows, if the hosts file has been updated, the script will welcome you for the update process!  
   
 > Installation:  
 > > - Download the latest version "turkish-ad-hosts-windows.bat" from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page and double-click to run.  
