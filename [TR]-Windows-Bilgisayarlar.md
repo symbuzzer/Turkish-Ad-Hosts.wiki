@@ -28,6 +28,6 @@
 > > - Windows'u her çalıştırdığınızda script otomatik olarak gerekli güncellemeleri gerçekleştirecektir.  
   
 > Kaldırma:  
-> > - Windows bilgisayarınızdaki "Bilgisayarım > C:\Users\ %kullanıcıadınız%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" klasöründeki "turkish-ad-hosts-windows.bat" dosyasını silin.  
+> > - Windows bilgisayarınızdaki "Bilgisayarım > C:\Users\ %kullanıcıadınız%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" klasöründeki "startup.bat" dosyasını silin.  
 > > - Windows bilgisayarınızdaki "Bilgisayarım > C:\Windows\System32\drivers\etc" klasöründeki "hosts" dosyasını silin.  
 > > - Windows sistemi orijinal hosts dosyasını daha sonra otomatik olarak oluşturacaktır.  
