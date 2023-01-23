@@ -9,7 +9,6 @@
   
 > Updating:  
 > > - You should periodically check for updates from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page and download the latest "hosts" file here and repeat the installation process above.  
-> > - If there is no update, you will not encounter any interface. If there is an update available, the script will greet you when Windows starts.  
   
 > Uninstallation:  
 > > - Delete the "hosts" file in the "My Computer > C:\Windows\System32\drivers\etc" folder on your Windows computer.  
@@ -27,6 +26,7 @@
   
 > Updating:   
 > > - Every time you run Windows, the script will automatically perform the necessary updates.  
+> > - If there is no update, you will not encounter any interface. If there is an update available, the script will greet you when Windows starts.  
   
 > Uninstallation:  
 > > - Delete the "startup.bat" file in the "My Computer > C:\Users\ %yourusername%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" folder on your Windows computer.  
