@@ -26,6 +26,7 @@
   
 > Güncelleme:  
 > > - Windows'u her çalıştırdığınızda script otomatik olarak gerekli güncellemeleri gerçekleştirecektir.  
+> > - Eğer herhangi bir güncelleme yoksa, herhangi bir arayüzle karşılaşmayacaksınız. Eğer bir güncelleme mevcutsa script Windows başladığında sizi karşılayacak.  
   
 > Kaldırma:  
 > > - Windows bilgisayarınızdaki "Bilgisayarım > C:\Users\ %kullanıcıadınız%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" klasöründeki "startup.bat" dosyasını silin.  
