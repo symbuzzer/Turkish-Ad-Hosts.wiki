@@ -8,7 +8,8 @@
 > > - No need to restart Windows.  
   
 > Updating:  
-> > - You should periodically check for updates from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page and download the latest "hosts" file here and repeat the installation process above.
+> > - You should periodically check for updates from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page and download the latest "hosts" file here and repeat the installation process above.  
+> > - If there is no update, you will not encounter any interface. If there is an update available, the script will greet you when Windows starts.  
   
 > Uninstallation:  
 > > - Delete the "hosts" file in the "My Computer > C:\Windows\System32\drivers\etc" folder on your Windows computer.  
