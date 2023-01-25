@@ -1,3 +1,4 @@
   - En son sürüm [Magisk Modulünü](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) cihazınıza indirin.  
+  - Magisk uygulamasının ayarlar kısmından "sistemsiz hosts"u devre dışı bırakın.  
   - "Turkish-Ad-Hosts-Magisk-Module-vyymmddhh.zip" dosyasını Magisk uygulamasının moduller kısmından yükleyin.  
   - Cihazı yeniden başlatın
