@@ -6,6 +6,7 @@
  > [Non rooted Android devices](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Non-rooted-Android-devices)  
  > [Rooted Android devices (Adaway)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Rooted-Android-devices-(Adaway))  
  > [Rooted Android devices (Magisk)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Rooted-Android-devices-(Magisk))  
+ > [iOS devices (AdGuard)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-AdGuard-DNS)
   
 -------------------------------
 ## [TR] Turkish-Ad-Hosts'u farklı cihaz ve platformlarda kullanma  
@@ -16,4 +17,5 @@
  > [Rootsuz Android cihazlar](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Rootsuz-Android-cihazlar)  
  > [Rootlu Android cihazlar (Adaway)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Rootlu-Android-cihazlar-(Adaway))  
  > [Rootlu Android cihazlar (Magisk)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Rootlu-Android-cihazlar-(Magisk))  
+ > [iOS cihazlar (Adguard)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-AdGuard-DNS)  
 -----------  
