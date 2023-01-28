@@ -1,3 +1,4 @@
   - [Chrome Web Mağazası](https://chrome.google.com/webstore/category/extensions)ndan herhangi bir reklam engelleme eklentisi indirin  
   - https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/hosts linkini host kaynaklarına ekleyin.  
+  - Eğer bu link çalışmıyorsa, https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/adguard.txt linkini host kaynaklarına ekleyin.  
   - Tarayıcınızı kapatıp yeniden açın  
