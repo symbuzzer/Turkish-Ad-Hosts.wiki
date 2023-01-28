@@ -1,0 +1,2 @@
+* [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) sayfasından son sürüm "adguard.txt" dosyasını indirin.
+* [AdGuard DNS > Sunucu ayarları > Kullanıcı kuralları > İçe aktar](https://adguard-dns.io/dashboard/settings/userrules) bölümünden "adguard.txt" dosyasını yükleyin.
