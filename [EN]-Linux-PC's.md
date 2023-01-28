@@ -20,13 +20,13 @@
 > > - As a result of these operations, your old hosts file records will be deleted if you have installed them before!  
   
 > Installation:  
-> > - Download the latest version "turkish-ad-hosts-windows.sh" from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page and double-click to run.  
+> > - Download the latest version "turkish-ad-hosts-linux.sh" from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page and double-click to run.  
 > > - At the first run, the script will download the latest "hosts" file from Github to your computer and copy it to the required location. 
   
 > Updating:   
 > > - Every time you run Linux, the script will automatically perform the necessary updates.  
   
 > Uninstallation:  
-> > - Delete the "turkish-ad-hosts-windows.sh" file in the "/etc/profile.d/" folder on your Linux computer.  
+> > - Delete the "turkish-ad-hosts-linux.sh" file in the "/etc/profile.d/" folder on your Linux computer.  
 > > - Delete the "hosts" file in the "etc/" folder on your Linux computer.  
 > > - The Windows system will automatically create the original hosts file later.  
