@@ -1,4 +1,5 @@
 ## [EN] Using Turkish-Ad-Hosts on different devices/platforms  
+ > [AdGuard DNS](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-AdGuard-DNS)  
  > [Chrome based browsers](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Chrome-based-browsers)  
  > [Windows PC's](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Windows-PC's)  
  > [Linux PC's](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Linux-PC's)  
@@ -8,6 +9,7 @@
   
 -------------------------------
 ## [TR] Turkish-Ad-Hosts'u farklı cihaz ve platformlarda kullanma  
+ > [AdGuard DNS](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-AdGuard-DNS)  
  > [Chrome tabanlı tarayıcılar](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Chrome-tabanl%C4%B1-taray%C4%B1c%C4%B1lar)  
  > [Windows Bilgisayarlar](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Windows-Bilgisayarlar)  
  > [Linux Bilgisayarlar](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Linux-Bilgisayarlar)  
