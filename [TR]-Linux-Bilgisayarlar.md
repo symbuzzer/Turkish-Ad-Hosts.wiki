@@ -20,13 +20,13 @@
 > > - Bu işlemler sonucunda eğer daha önce yüklemişseniz eski hosts dosyası kayıtlarınız silinir!   
   
 > Yükleme:  
-> > - [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) sayfasından son sürüm "turkish-ad-hosts-windows.sh" dosyasını indirin ve çift tıklayarak çalıştırın.  
+> > - [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) sayfasından son sürüm "turkish-ad-hosts-linux.sh" dosyasını indirin ve çift tıklayarak çalıştırın.  
 > > - Script ilk çalıştırmada Github'taki en güncel "hosts" dosyasını bilgisayarınıza indirip gerekli yere kopyalayacaktır.  
   
 > Güncelleme:  
 > > - Linux'u her çalıştırdığınızda script otomatik olarak gerekli güncellemeleri gerçekleştirecektir.  
   
 > Kaldırma:  
-> > - Linux bilgisayarınızdaki "/etc/profile.d/" klasöründeki "turkish-ad-hosts-windows.sh" dosyasını silin.  
+> > - Linux bilgisayarınızdaki "/etc/profile.d/" klasöründeki "turkish-ad-hosts-linux.sh" dosyasını silin.  
 > > - Linux bilgisayarınızdaki "etc/" klasöründeki "hosts" dosyasını silin.  
 > > - Linux sistemi orijinal hosts dosyasını daha sonra otomatik olarak oluşturacaktır.  
