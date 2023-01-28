@@ -1,0 +1,2 @@
+* Download the latest version "adguard.txt" file from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page.
+* Upload the "adguard.txt" file from [AdGuard DNS > Server settings > User rules > Import](https://adguard-dns.io/dashboard/settings/userrules)
