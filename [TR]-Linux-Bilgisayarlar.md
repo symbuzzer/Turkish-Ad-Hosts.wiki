@@ -20,7 +20,9 @@
 > > - Bu işlemler sonucunda eğer daha önce yüklemişseniz eski hosts dosyası kayıtlarınız silinir!   
   
 > Yükleme:  
-> > - [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) sayfasından son sürüm "turkish-ad-hosts-linux.sh" dosyasını indirin ve çift tıklayarak çalıştırın.  
+> > - [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) sayfasından son sürüm "turkish-ad-hosts-linux.sh" dosyasını indirin ve çift tıklayarak çalıştırın veya terminali açıp şu komutları girin:  
+> >   * "chmod +x ./turkish-ad-hosts-linux.sh"
+> >   * "./turkish-ad-hosts-linux.sh"  
 > > - Script ilk çalıştırmada Github'taki en güncel "hosts" dosyasını bilgisayarınıza indirip gerekli yere kopyalayacaktır.  
   
 > Güncelleme:  
