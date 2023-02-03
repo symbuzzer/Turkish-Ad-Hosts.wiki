@@ -4,7 +4,7 @@
   
 > Yükleme:  
 > > - [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) sayfasından son sürüm "hosts" dosyasını indirin.  
-> > - İndirdiğiniz "hosts" dosyasını Windows bilgisayarınızdaki "etc/" klasöründeki "hosts" dosyasının üzerine root yetkisiyle yazın.  
+> > - İndirdiğiniz "hosts" dosyasını Linux bilgisayarınızdaki "etc/" klasöründeki "hosts" dosyasının üzerine root yetkisiyle yazın.  
 > > - Linux'u yeniden başlatmanıza gerek yoktur.  
   
 > Güncelleme:  
@@ -27,6 +27,7 @@
   
 > Güncelleme:  
 > > - Linux'u her çalıştırdığınızda script otomatik olarak gerekli güncellemeleri gerçekleştirecektir.  
+> > - Ayırca terminalden "etc/turkish-ad-hosts-linux.sh" komutuyla veya "etc/" klasöründeki "turkish-ad-hosts-linux.sh" dosyasını çift tıklayarak manuel olarak güncelleyebilirsiniz.  
   
 > Kaldırma:  
 > > - Linux bilgisayarınızdaki "/etc/profile.d/" klasöründeki "turkish-ad-hosts-linux.sh" dosyasını silin.  
