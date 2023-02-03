@@ -27,7 +27,7 @@
   
 > Updating:   
 > > - Every time you run Linux, the script will automatically perform the necessary updates.  
-> > - Also you can run "etc/turkish-ad-hosts-linux.sh" command from terminal or double-click "turkish-ad-hosts-linux.sh" file in "etc/" folder.   
+> > - Also you can manually update with running "etc/turkish-ad-hosts-linux.sh" command from terminal or double-clicking "turkish-ad-hosts-linux.sh" file in "etc/" folder.   
   
 > Uninstallation:  
 > > - Delete the "turkish-ad-hosts-linux.sh" file in the "/etc/profile.d/" folder on your Linux computer.  
