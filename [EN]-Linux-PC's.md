@@ -4,7 +4,7 @@
   
 > Installation:  
 > > - Download the latest version "hosts" file from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page.  
-> > - Overwrite the "hosts" file you downloaded to the "hosts" file in the "etc/" folder on your Windows computer with root permission.  
+> > - Overwrite the "hosts" file you downloaded to the "hosts" file in the "etc/" folder on your Linux computer with root permission.  
 > > - No need to restart Linux.  
   
 > Updating:  
@@ -27,6 +27,7 @@
   
 > Updating:   
 > > - Every time you run Linux, the script will automatically perform the necessary updates.  
+> > - Also you can run "etc/turkish-ad-hosts-linux.sh" command from terminal or double-click "turkish-ad-hosts-linux.sh" file in "etc/" folder.   
   
 > Uninstallation:  
 > > - Delete the "turkish-ad-hosts-linux.sh" file in the "/etc/profile.d/" folder on your Linux computer.  
