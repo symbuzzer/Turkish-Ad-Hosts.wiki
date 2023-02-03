@@ -20,7 +20,9 @@
 > > - As a result of these operations, your old hosts file records will be deleted if you have installed them before!  
   
 > Installation:  
-> > - Download the latest version "turkish-ad-hosts-linux.sh" from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page and double-click to run.  
+> > - Download the latest version "turkish-ad-hosts-linux.sh" from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page and double-click to run or open terminal and run these commands:  
+> >   * "chmod +x ./turkish-ad-hosts-linux.sh"
+> >   * "./turkish-ad-hosts-linux.sh"
 > > - At the first run, the script will download the latest "hosts" file from Github to your computer and copy it to the required location. 
   
 > Updating:   
