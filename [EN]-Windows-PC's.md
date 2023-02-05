@@ -29,4 +29,4 @@
 > > - Also, if you want to manually check and install updates, simply run the "Turkish-Ad-Hosts" shortcut in the "Turkish-Ad-Hosts" folder in the Start menu.  
   
 > Uninstallation:  
-> > - It is enough to run the "Uninstall" shortcut in the "Turkish-Ad-Hosts" folder of the Start menu.
+> > - Simply run the "Uninstall" shortcut in the "Turkish-Ad-Hosts" folder of the start menu.  
