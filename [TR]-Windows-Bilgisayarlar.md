@@ -25,8 +25,8 @@
 > > - Script ilk çalıştırmada Github'taki en güncel "hosts" dosyasını bilgisayarınıza indirip gerekli yere kopyalayacaktır.  
   
 > Güncelleme:  
-> > - Windows'u her çalıştırdığınızda script otomatik olarak gerekli güncellemeleri gerçekleştirecektir.  
-> > - Eğer herhangi bir güncelleme yoksa, herhangi bir arayüzle karşılaşmayacaksınız. Eğer bir güncelleme mevcutsa script Windows başladığında sizi karşılayacak.  
+> > - Windows'u her çalıştırdığınızda script otomatik olarak gerekli güncellemeleri gerçekleştirecektir. Eğer herhangi bir güncelleme yoksa, herhangi bir arayüzle karşılaşmayacaksınız. Eğer bir güncelleme mevcutsa script Windows başladığında sizi karşılayacak.  
+> > - Ayrıca manuel olarak güncellemeleri kontrol etmek ve yüklemek isterseniz, Başlat menüsünde yer alan "Turkish-Ad-Hosts" kısayolunu çalıştırmanız yeterli.  
   
 > Kaldırma:  
 > > - Windows bilgisayarınızdaki "Bilgisayarım > C:\Users\ %kullanıcıadınız%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" klasöründeki "startup.bat" dosyasını silin.  
