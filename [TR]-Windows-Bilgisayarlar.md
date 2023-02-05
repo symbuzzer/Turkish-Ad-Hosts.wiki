@@ -26,9 +26,7 @@
   
 > Güncelleme:  
 > > - Windows'u her çalıştırdığınızda script otomatik olarak gerekli güncellemeleri gerçekleştirecektir. Eğer herhangi bir güncelleme yoksa, herhangi bir arayüzle karşılaşmayacaksınız. Eğer bir güncelleme mevcutsa script Windows başladığında sizi karşılayacak.  
-> > - Ayrıca manuel olarak güncellemeleri kontrol etmek ve yüklemek isterseniz, Başlat menüsünde yer alan "Turkish-Ad-Hosts" kısayolunu çalıştırmanız yeterli.  
+> > - Ayrıca manuel olarak güncellemeleri kontrol etmek ve yüklemek isterseniz, Başlat menüsünde yer alan "Turkish-Ad-Hosts" klasöründeki "Turkish-Ad-Hosts" kısayolunu çalıştırmanız yeterli.  
   
 > Kaldırma:  
-> > - Windows bilgisayarınızdaki "Bilgisayarım > C:\Users\ %kullanıcıadınız%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" klasöründeki "startup.bat" dosyasını silin.  
-> > - Windows bilgisayarınızdaki "Bilgisayarım > C:\Windows\System32\drivers\etc" klasöründeki "hosts" dosyasını silin.  
-> > - Windows sistemi orijinal hosts dosyasını daha sonra otomatik olarak oluşturacaktır.  
+> > - Başlat menüsü "Turkish-Ad-Hosts" klasöründe yer alan "Uninstall" kısayolunu çalıştırmanız yeterlidir. 
