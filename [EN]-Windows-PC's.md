@@ -25,8 +25,8 @@
 > > - At the first run, the script will download the latest "hosts" file from Github to your computer and copy it to the required location. 
   
 > Updating:   
-> > - Every time you run Windows, the script will automatically perform the necessary updates.  
-> > - If there is no update, you will not encounter any interface. If there is an update available, the script will greet you when Windows starts.  
+> > - Every time you run Windows, the script will automatically perform the necessary updates. If there is no update, you will not encounter any interface. If there is an update available, the script will greet you when Windows starts.  
+> > - Also, if you want to manually check and install updates, simply run the "Turkish-Ad-Hosts" shortcut in the Start menu.
   
 > Uninstallation:  
 > > - Delete the "startup.bat" file in the "My Computer > C:\Users\ %yourusername%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" folder on your Windows computer.  
