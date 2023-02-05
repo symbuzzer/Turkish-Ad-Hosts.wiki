@@ -26,9 +26,7 @@
   
 > Updating:   
 > > - Every time you run Windows, the script will automatically perform the necessary updates. If there is no update, you will not encounter any interface. If there is an update available, the script will greet you when Windows starts.  
-> > - Also, if you want to manually check and install updates, simply run the "Turkish-Ad-Hosts" shortcut in the Start menu.
+> > - Also, if you want to manually check and install updates, simply run the "Turkish-Ad-Hosts" shortcut in the "Turkish-Ad-Hosts" folder in the Start menu.  
   
 > Uninstallation:  
-> > - Delete the "startup.bat" file in the "My Computer > C:\Users\ %yourusername%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" folder on your Windows computer.  
-> > - Delete the "hosts" file in the "My Computer > C:\Windows\System32\drivers\etc" folder on your Windows computer.  
-> > - The Windows system will automatically create the original hosts file later.  
+> > - It is enough to run the "Uninstall" shortcut in the "Turkish-Ad-Hosts" folder of the Start menu.
