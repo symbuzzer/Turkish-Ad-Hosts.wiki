@@ -5,5 +5,6 @@
 > > - Don't change "List format: BLOCK" and "Type: URL"  
 > > - If you get a "failed to apply" error, try disconnecting the VPN and restarting the application.  
   
+----------------
 > ## 2. AdGuard Method:  
 > > - Follow instructions [here](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-AdGuard-DNS)
