@@ -16,4 +16,4 @@
 > > * Set the DNS setting from "custom" to "auto" for your **Android device**.
 > > * For **Chrome-based browsers**, open the **chrome://settings/security** page from the browser and disable the "Use secure DNS" option there or select the other DNS options defined there instead of the "custom" option.
 > > * For **Android TV, Smart TV, Game Consoles** you need to delete the DNS addresses you have entered on your device.
-> > * If you want to continue using AdGuard DNS but only remove Turkish Ad Hosts, [Server settings > Manage block lists > ENG: Turkish Ad Hosts](https://adguard-dns.io/tr/dashboard/ settings/blocklist?retention=HOURS_24) option.
+> > * If you want to continue using AdGuard DNS but only remove Turkish Ad Hosts, [Server settings > Manage block lists > TUR: Turkish Ad Hosts](https://adguard-dns.io/tr/dashboard/ settings/blocklist?retention=HOURS_24) option.
