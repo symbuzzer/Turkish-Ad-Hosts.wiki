@@ -25,11 +25,10 @@
 > >   * "./turkish-ad-hosts-linux.sh"  
 > > - Script ilk çalıştırmada Github'taki en güncel "hosts" dosyasını bilgisayarınıza indirip gerekli yere kopyalayacaktır.  
   
-> ### Güncelleme:  
-> > - Linux'u her çalıştırdığınızda script otomatik olarak gerekli güncellemeleri gerçekleştirecektir.  
-> > - Ayırca terminalden "etc/turkish-ad-hosts-linux.sh" komutuyla veya "etc/" klasöründeki "turkish-ad-hosts-linux.sh" dosyasını çift tıklayarak manuel olarak güncelleyebilirsiniz.  
+> ### Güncelleme:   
+> > - Terminalden "turkish-ad-hosts-linux.sh" komutuyla veya "home" klasöründeki "turkish-ad-hosts-linux.sh" dosyasını çift tıklayarak manuel olarak güncelleyebilirsiniz.  
   
 > ### Kaldırma:  
-> > - Linux bilgisayarınızdaki "/etc/profile.d/" klasöründeki "turkish-ad-hosts-linux.sh" dosyasını silin.  
+> > - Linux bilgisayarınızdaki "home" klasöründeki "turkish-ad-hosts-linux.sh" dosyasını silin.  
 > > - Linux bilgisayarınızdaki "etc/" klasöründeki "hosts" dosyasını silin.  
 > > - Linux sistemi orijinal hosts dosyasını daha sonra otomatik olarak oluşturacaktır.  
