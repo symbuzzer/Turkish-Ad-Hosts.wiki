@@ -26,10 +26,9 @@
 > > - At the first run, the script will download the latest "hosts" file from Github to your computer and copy it to the required location. 
   
 > ### Updating:   
-> > - Every time you run Linux, the script will automatically perform the necessary updates.  
-> > - Also you can manually update with running "etc/turkish-ad-hosts-linux.sh" command from terminal or double-clicking "turkish-ad-hosts-linux.sh" file in "etc/" folder.   
+> > - Also you can manually update with running "turkish-ad-hosts-linux.sh" command from terminal or double-clicking "turkish-ad-hosts-linux.sh" file in "home" folder.   
   
 > ### Uninstallation:  
-> > - Delete the "turkish-ad-hosts-linux.sh" file in the "/etc/profile.d/" folder on your Linux computer.  
+> > - Delete the "turkish-ad-hosts-linux.sh" file in the "home" folder on your Linux computer.  
 > > - Delete the "hosts" file in the "etc/" folder on your Linux computer.  
 > > - The Windows system will automatically create the original hosts file later.  
