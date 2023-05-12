@@ -1,4 +1,4 @@
   - Download latest version of [Magisk Module](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) from your device.  
   - Disable the "systemless hosts" from the settings section of the Magisk application.  
-  - Install "Turkish-Ad-Hosts-Magisk-Module-vyymmddhh.zip" file from Magisk app's modules section.  
+  - Install "turkish-ad-hosts-magisk-module-vyymmddhh.zip" file from Magisk app's modules section.  
   - Reboot device
