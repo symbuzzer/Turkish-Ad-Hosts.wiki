@@ -1,4 +1,4 @@
-> ## 1. Adaway metodu:
+> ## 1. AdAway metodu:
 > > - [AdAway](https://github.com/AdAway/AdAway/releases)'ın son sürümünü indirin ve kurun.  
 > > - "VPN temelli reklam engelleyici"yi seçin. Eğer seçilebilir değilse Android VPN Ayarlarından "Her zaman açık VPN" seçeneğini kapatın.  
 > > - https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/hosts linkini "host kaynakları" bölümündeki "Location" bölümüne herhangi bir "Label" girerek ekleyin.  
