@@ -1,5 +1,5 @@
 - [Adguard](https://adguard.com/tr/adguard-android/overview.html)'ın son sürümünü indirip kurun.  
 - Uygulamayı çalıştırıp kurulumunuzu tamamladıktan sonra, sol taraftaki menüden "DNS Filtreleme"yi seçin.  
-- Gelen sayfada DNS filtrelemeyi aktifleştirdikten sonra, "DNS isteklerini engelle"yi aktifleştirin ve üzerine tıklayın.  
+- Gelen sayfada "DNS filtreleme"yi aktifleştirdikten sonra, "DNS isteklerini engelle"yi aktifleştirin ve üzerine tıklayın.  
 - Açılan sayfanın en aşağısından "YENİ DNS FİLTRESİ"ni seçin ve açılan sayfaya "https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/adguard/filter.txt" adresini yapıştırıp "İÇE AKTAR" seçeneğini seçin.  
 - Açılan sayfada isim olarak Turkish Ad Hosts veya istediğiniz başka bir ismi girdikten sonra "EKLE" butonuna basın.  
