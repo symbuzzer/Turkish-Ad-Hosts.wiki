@@ -11,8 +11,11 @@
 - No need to restart Linux.  
   
 ## Updating:  
-- You should periodically check for updates from the [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) page and download the latest "hosts" file here and repeat the installation process above.  
+- You should periodically repeat the installation process above.  
   
 ## Uninstallation:  
-- Delete the "hosts" file in the "etc/" folder on your Linux computer.  
-- The Linux system will automatically create the original hosts file later.  
+- Run the following codes in the terminal:  
+```
+  - cd /etc/
+  - sudo rm hosts
+``` 
