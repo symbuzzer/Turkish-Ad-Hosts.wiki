@@ -18,3 +18,4 @@
 ```
   - cd /etc/
   - sudo rm hosts
+``` 
