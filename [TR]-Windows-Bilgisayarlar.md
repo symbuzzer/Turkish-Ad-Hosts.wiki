@@ -4,7 +4,7 @@
 > > - Bu scripti kullanmanız halinde, Windows'u her başlattığınızda, eğer hosts dosyası güncellenmişse script güncelleme işlemi için sizi karşılar!    
   
 > ### Yükleme:  
-> > - [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) sayfasından son sürüm "turkish-ad-hosts-windows.bat" dosyasını indirin ve çift tıklayarak çalıştırın.  
+> > - Son sürüm "[turkish-ad-hosts-windows.bat](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases/latest/download/turkish-ad-hosts-windows.bat)" dosyasını indirin ve çift tıklayarak çalıştırın.  
 > > - Script ilk çalıştırmada Github'taki en güncel "hosts" dosyasını bilgisayarınıza indirip gerekli yere kopyalayacaktır.  
   
 > ### Güncelleme:  
@@ -20,7 +20,7 @@
 > > - Bu işlemler sonucunda eğer daha önce yüklemişseniz eski hosts dosyası kayıtlarınız silinir!  
   
 > ### Yükleme:  
-> > - [Releases](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases) sayfasından son sürüm "hosts" dosyasını indirin.  
+> > - Son sürüm "[hosts](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases/latest/download/hosts)" dosyasını indirin.  
 > > - İndirdiğiniz "hosts" dosyasını Windows bilgisayarınızdaki "Bilgisayarım > C:\Windows\System32\drivers\etc" klasöründeki "hosts" dosyasının üzerine yazın.  
 > > - Windows'u yeniden başlatmanıza gerek yoktur.  
   
