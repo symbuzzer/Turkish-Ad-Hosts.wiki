@@ -1,5 +1,5 @@
 - Download and install the latest version of [Adguard](https://adguard.com/en/adguard-android/overview.html).
 - After running the application and completing installation, select "DNS Filtering" from the left menu.
 - After activating "DNS filtering" on the next page, enable "Block DNS requests" and click on it.
-- Select "NEW DNS FILTER" from the bottom of the page that opens and paste the address "https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/adguard/filter.txt" into the page that opens and select "IMPORT" .
+- Select "NEW DNS FILTER" from the bottom of the page that opens and paste the address ``` https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/adguard/filter.txt ``` into the page that opens and select "IMPORT" .
 - On the next page, enter Turkish Ad Hosts or any other name you want and press the "ADD" button.
