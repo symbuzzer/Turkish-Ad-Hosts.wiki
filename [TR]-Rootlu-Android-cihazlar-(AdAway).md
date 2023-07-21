@@ -1,5 +1,6 @@
   - [AdAway](https://github.com/AdAway/AdAway/releases)'ın son sürümünü indirin ve kurun.  
   - Magisk ayarlarından "Sistemsiz hosts" seçeneğini aktifleştirin.  
+  - KernelSU kullanıyorsanız "[systemless hosts KernelSU module](https://github.com/symbuzzer/systemless-hosts-KernelSU-module/releases/latest/download/systemless-hosts-KernelSU-module.zip)" modülünü yükleyin.  
   - "Root temelli reklam engelleyici"yi seçin ve root izni verin.    
   - ``` https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/hosts ``` linkini "host kaynakları" bölümündeki "Location" bölümüne herhangi bir "Label" girerek ekleyin.  
   - "List format: BLOCK" and "Type: URL" seçeneklerini değiştirmeyin.  
