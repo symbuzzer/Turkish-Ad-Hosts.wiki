@@ -1,5 +1,6 @@
   - Download and install latest version of [AdAway](https://github.com/AdAway/AdAway/releases)  
   - Enable "Systemless Hosts" from Magisk settings.  
+  - If you are using KernelSU, install the "[systemless hosts KernelSU module](https://github.com/symbuzzer/systemless-hosts-KernelSU-module/releases/latest/download/systemless-hosts-KernelSU-module.zip)".
   - Select "Root based ad blocker" and give root permission to AdAway.
   - Add this link to "Location" section on "host sources": ``` https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/hosts ``` and enter any "Label"  
   - Don't change "List format: BLOCK" and "Type: URL"  
