@@ -1,5 +1,5 @@
-- ### [[TR] Başarılı bir şekilde yüklenip yüklenmediğini kontrol etme](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Ba%C5%9Far%C4%B1l%C4%B1-bir-%C5%9Fekilde-y%C3%BCklenip-y%C3%BCklenmedi%C4%9Fini-kontrol-etme)
-- ### [[EN] Check if it is successfully installed](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Check-if-it-is-successfully-installed)  
+- [[TR] Başarılı bir şekilde yüklenip yüklenmediğini kontrol etme](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Ba%C5%9Far%C4%B1l%C4%B1-bir-%C5%9Fekilde-y%C3%BCklenip-y%C3%BCklenmedi%C4%9Fini-kontrol-etme)
+- [[EN] Check if it is successfully installed](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Check-if-it-is-successfully-installed)  
 -----------  
 
 ## [TR] Turkish-Ad-Hosts'u farklı cihaz ve platformlarda kullanma  
