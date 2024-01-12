@@ -1,0 +1,5 @@
+  - En son sürüm [modül dosyasını](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases/latest/download/turkish-ad-hosts-magisk-kernelsu-apatch-module.zip) cihazınıza indirin.  
+  - Magisk uygulamasının ayarlar kısmından "sistemsiz hosts"u devre dışı bırakın.  
+  - KernelSU veya APatch kullanıyorsanız herhangi bir hosts aktifleştirme modülünün yüklü olmadığından emin olun.  
+  - "turkish-ad-hosts-magisk-kernelsu-module.zip" dosyasını Magisk, KernelSU veya APatch uygulamasının modüller kısmından yükleyin.  
+  - Cihazı yeniden başlatın
