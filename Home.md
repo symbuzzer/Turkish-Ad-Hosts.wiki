@@ -11,7 +11,7 @@
 - [Rootsuz Android cihazlar (AdAway)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Rootsuz-Android-cihazlar-(AdAway))  
 - [Rootsuz Android cihazlar (AdGuard)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Rootsuz-Android-Cihazlar-(AdGuard))
 - [Rootlu Android cihazlar (AdAway)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Rootlu-Android-cihazlar-(AdAway))  
-- [Rootlu Android cihazlar (Magisk & KernelSU)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Rootlu-Android-cihazlar-(Magisk-&-KernelSU))  
+- [Rootlu Android cihazlar (Magisk & KernelSU & APatch)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-Rootlu-Android-cihazlar-(Magisk-&-KernelSU-&-APatch))  
 - [iOS cihazlar (Adguard DNS)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BTR%5D-AdGuard-DNS)  
 -----------  
   
@@ -24,7 +24,7 @@
 - [Non rooted Android devices (AdAway)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Non-rooted-Android-devices-(AdAway))  
 - [Non rooted Android devices (AdGuard)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Non-rooted-Android-devices-(AdGuard))
 - [Rooted Android devices (AdAway)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Rooted-Android-devices-(AdAway))  
-- [Rooted Android devices (Magisk & KernelSU)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Rooted-Android-devices-(Magisk-&-KernelSU))  
+- [Rooted Android devices (Magisk & KernelSU & APatch)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-Rooted-Android-devices-(Magisk-&-KernelSU-&-APatch))  
 - [iOS devices (AdGuard DNS)](https://github.com/symbuzzer/Turkish-Ad-Hosts/wiki/%5BEN%5D-AdGuard-DNS)
   
 -------------------------------
