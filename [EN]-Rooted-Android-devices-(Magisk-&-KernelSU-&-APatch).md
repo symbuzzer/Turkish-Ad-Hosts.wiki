@@ -1,5 +1,5 @@
   - Download latest version of [module file](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases/latest/download/turkish-ad-hosts-magisk-kernelsu-apatch-module.zip) from your device.  
   - Disable the "systemless hosts" from the settings section of the Magisk application.  
   - If you're using KernelSU or APatch, make sure you don't have any hosts enabler modules installed.
-  - Install "turkish-ad-hosts-magisk-kernelsu-module.zip" file from Magisk, KernelSU or APatch app's modules section.  
+  - Install "turkish-ad-hosts-magisk-kernelsu-apatch-module.zip" file from Magisk, KernelSU or APatch app's modules section.  
   - Reboot device
